@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29e60f2cbc7ec324d9bdd42a92c42b57, type: 3}
+  m_Name: PlayerMovementConfig
+  m_EditorClassIdentifier: FreelancerSim.Runtime::FreelancerSim.Data.PlayerMovementConfigSO
+  MoveSpeed: 3
+  MovementSmoothSpeed: 14
+  Gravity: -19.62
+  TouchLookSensitivity: 0.22
+  EditorMouseSensitivity: 0.18
+  MinPitch: -70
+  MaxPitch: 75
+  EnableHeadBob: 1
+  HeadBobFrequency: 8.5
+  HeadBobAmplitude: 0.025

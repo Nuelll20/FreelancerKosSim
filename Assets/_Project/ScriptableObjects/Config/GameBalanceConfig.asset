@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4a23ecd50275684788d258a83d89ce6, type: 3}
+  m_Name: GameBalanceConfig
+  m_EditorClassIdentifier: FreelancerSim.Runtime::FreelancerSim.Data.GameBalanceConfigSO
+  DayStartHour: 7
+  DayEndHour: 24
+  RealMinutesPerGameDay: 8
+  MaxEnergy: 100
+  StartingEnergy: 100
+  MaxMood: 100
+  StartingMood: 85
+  PassiveEnergyDrainPerGameHour: 1.5
+  PassiveMoodDrainPerGameHour: 1
+  SleepEnergyRestore: 85
+  SleepMoodRestore: 20
+  StartingMoney: 500000
+  RentCycleDays: 14
+  RentAmount: 750000
+  PlaceholderYoFoodPrice: 25000
+  PlaceholderYoFoodEnergy: 35
+  PlaceholderYoFoodMood: 18
+  PlaceholderYoFoodDeliveryGameMinutes: 15
